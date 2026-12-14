@@ -1,4 +1,6 @@
-# Notlar
+<p align="center"><img src="logo.png" width="128" height="128" alt="Notlar"></p>
+
+<h1 align="center">Notlar</h1>
 
 Notlar, notları bilgisayarındaki bir klasörde düz Markdown dosyaları olarak tutan, Windows ve macOS için
 bir masaüstü not defteri uygulamasıdır. Notların kendi dosyaların olarak kalır; uygulama olmadan da her
