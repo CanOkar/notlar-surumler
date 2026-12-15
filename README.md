@@ -32,6 +32,7 @@ En son sürüm: **[Releases](../../releases/latest)** sayfasından.
 | --- | --- | --- |
 | Windows | `Notlar-v<sürüm>-setup.exe` | Windows 10 / 11, 64 bit |
 | macOS | `Notlar-v<sürüm>-mac-arm64.dmg` | macOS 11 Big Sur ve sonrası, Apple Silicon (M1 ve sonrası) |
+| macOS (Intel) | `Notlar-v<sürüm>-mac-x64.dmg` | macOS 11 Big Sur ve sonrası, Intel işlemcili Mac (3.66.0 ve sonrası) |
 
 **Windows:** `setup.exe`yi çalıştır. Yönetici izni istemez; Notlar kullanıcı klasörüne kurulur, masaüstü ve
 Başlat menüsü kısayolu oluşturulur. Paket imzalı olmadığı için Windows "bilgisayarınız korundu" uyarısı
@@ -39,7 +40,7 @@ verebilir: **Ek bilgi > Yine de çalıştır**.
 
 **macOS:** dmg'yi aç, Notlar'ı **Uygulamalar** klasörüne sürükle ve oradan çalıştır. Uygulama Apple
 geliştirici imzası taşımadığı için ilk açılışta macOS uyarı verebilir: Notlar'a sağ tıklayıp **Aç** de ya da
-**Sistem Ayarları > Gizlilik ve Güvenlik** bölümünden izin ver. Intel işlemcili Mac'ler desteklenmez.
+**Sistem Ayarları > Gizlilik ve Güvenlik** bölümünden izin ver. Mac'inin işlemcisini  > Bu Mac Hakkında bölümünden öğrenebilirsin: "Apple M…" yazıyorsa mac-arm64, "Intel" yazıyorsa mac-x64 paketini indir. Yanlış paket açılmaz, simgenin üstünde çizgi görünür.
 
 ## Güncellemeler
 
